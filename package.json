@@ -1,0 +1,1 @@
+{"name":"ukk2027-tkj-monitor","private":true,"scripts":{"dev":"wrangler pages dev public --d1 DB --r2 BUCKET","deploy":"wrangler pages deploy public","db:migrate":"wrangler d1 migrations apply DB --remote"},"devDependencies":{"wrangler":"^4.0.0"}}

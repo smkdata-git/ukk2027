@@ -1,0 +1,5 @@
+node_modules/
+.wrangler/
+.DS_Store
+roster.csv
+migrations/0002_seed_roster.sql
