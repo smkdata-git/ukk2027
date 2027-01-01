@@ -2,4 +2,8 @@ node_modules/
 .wrangler/
 .DS_Store
 roster.csv
+roster-xiitkj1.csv
 migrations/0002_seed_roster.sql
+migrations/0006_seed_xiitkj1.sql
+public/modul-drive-download
+public/modul-text.txt
